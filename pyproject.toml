@@ -1,0 +1,12 @@
+[project]
+name = "askme-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "duckduckgo-search>=8.1.1",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "tenacity>=8.2.3",  # Add tenacity for retry logic
+]
